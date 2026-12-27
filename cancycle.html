@@ -223,35 +223,35 @@ pure(0).note()
 
 // Levels and other controls for Csound instruments. 
 // Levels are initially more or less balanced.
-/*  1 */ .gk_TubularBell_level(slider(0.55, 0, 1).sub(.5).mul(100))
-/*  2 */ .gk_Droner_level(slider(0.13, 0, 1).sub(.5).mul(100))
-/*  3 */ .gk_SeidelHarmOsc_level(slider(0.5, 0, 1).sub(.5).mul(100))
-/*  4 */ .gk_Shiner_level(slider(0.525, 0, 1).sub(.5).mul(100))
-/*  5 */ .gk_Xing_level(slider(0.1, 0, 1).sub(.5).mul(100))
-/*  6 */ .gk_Guitar_level(slider(0.6, 0, 1).sub(.5).mul(100))
-/*  7 */ .gk_FilteredSines_level(slider(0.22, 0, 1).sub(.5).mul(100))
-/*  8 */ .gk_Blower_level(slider(0.54, 0, 1).sub(.5).mul(100)) 
+/*  1 */ .gk_TubularBell_level(slider(0.546, 0, 1).sub(.5).mul(100))
+/*  2 */ .gk_Droner_level(slider(0.175, 0, 1).sub(.5).mul(100))
+/*  3 */ .gk_SeidelHarmOsc_level(slider(0.566, 0, 1).sub(.5).mul(100))
+/*  4 */ .gk_Shiner_level(slider(0.461, 0, 1).sub(.5).mul(100))
+/*  5 */ .gk_Xing_level(slider(0.236, 0, 1).sub(.5).mul(100))
+/*  6 */ .gk_Guitar_level(slider(0.525, 0, 1).sub(.5).mul(100))
+/*  7 */ .gk_FilteredSines_level(slider(0.226, 0, 1).sub(.5).mul(100))
+/*  8 */ .gk_Blower_level(slider(0.593, 0, 1).sub(.5).mul(100)) 
          .gk_Blower_grainDensity(slider(90, 0, 1000)) 
          .gk_Blower_grainDuration(slider(0.02, 0.01, 2)) 
          .gk_Blower_grainAmplitudeRange(slider(100, 0, 1000)) 
          .gk_Blower_grainFrequencyRange(slider(10, 0, 300)) 
-/*  9 */ .gk_Sweeper_level(slider(0.375, 0, 1).sub(.5).mul(100))
+/*  9 */ .gk_Sweeper_level(slider(0.438, 0, 1).sub(.5).mul(100))
          .gk_Sweeper_britel(slider(0.5, 0, 4))
          .gk_Sweeper_britels(slider(0.25, 0, 4)) 
          .gk_Sweeper_briteh(slider(4, 0, 4)) 
          .gk_Sweeper_britehs(slider(0.5, 0, 4)) 
-/* 10 */ .gk_Plucked_level(slider(0.645, 0, 1).sub(.5).mul(100))
-/* 11 */ .gk_FMWaterBell_level(slider(0.6, 0, 1).sub(.5).mul(100))
-/* 12 */ .gk_YiString_level(slider(0.375, 0, 1).sub(.5).mul(100))
-/* 13 */ .gk_Harpsichord_level(slider(0.45, 0, 1).sub(.5).mul(100))
-/* 14 */ .gk_ZakianFlute_level(slider(0.5, 0, 1).sub(.5).mul(100))
-/* 15 */ .gk_Kung4_level(slider(0.5, 0, 1).sub(.5).mul(100))
-/* 16 */ .gk_Kung2_level(slider(0.55, 0, 1).sub(.5).mul(100))
-/* 17 */ .gk_Bower_level(slider(0.55, 0, 1).sub(.5).mul(100))  
+/* 10 */ .gk_Plucked_level(slider(0.618, 0, 1).sub(.5).mul(100))
+/* 11 */ .gk_FMWaterBell_level(slider(0.617, 0, 1).sub(.5).mul(100))
+/* 12 */ .gk_YiString_level(slider(0.455, 0, 1).sub(.5).mul(100))
+/* 13 */ .gk_Harpsichord_level(slider(0.487, 0, 1).sub(.5).mul(100))
+/* 14 */ .gk_ZakianFlute_level(slider(0.473, 0, 1).sub(.5).mul(100))
+/* 15 */ .gk_Kung4_level(slider(0.539, 0, 1).sub(.5).mul(100))
+/* 16 */ .gk_Kung2_level(slider(0.488, 0, 1).sub(.5).mul(100))
+/* 17 */ .gk_Bower_level(slider(0.554, 0, 1).sub(.5).mul(100))  
          .gk_Bower_pressure(slider(0.325, 0, 4))
 .gk_ReverbSC_feedback(slider(0.84, 0, 1))
 //.gain("<.03 .1@2 .2@3 .3@2 .02@2>/6".mul(3))
-.gk_MasterOutput_level(slider(0.493, 0, 1).sub(.5).mul(100))
+.gk_MasterOutput_level(slider(0.517, 0, 1).sub(.5).mul(100))
 .pianoroll({labels:1,fold:0,scaleauto:1,minMidi:10,maxMidi:100,fill:0,stroke:1,fillActive:1,cycles:32,playhead:.9})
 
 -->
@@ -622,7 +622,7 @@ pure(0).note()
 
 <CsoundSynthesizer>
 <CsOptions>
--+msg_color=0 -m34 -d --sample-accurate -f -odac 
+-+msg_color=0 -m34 -d -f -odac 
 </CsOptions>
 <CsInstruments>
 
@@ -634,23 +634,23 @@ nchnls = 2
 gi_ampmidicurve_dynamic_range init .375
 gi_ampmidicurve_exponent init 5
 
-maxalloc 1, 8
-maxalloc 2, 8
-maxalloc 3, 8
-maxalloc 4, 8
-maxalloc 5, 8
-maxalloc 6, 8
-maxalloc 7, 8
-maxalloc 8, 8
-maxalloc 9, 8
-maxalloc 10, 8
-maxalloc 11, 8
-maxalloc 12, 8
-maxalloc 13, 8
-maxalloc 14, 8
-maxalloc 15, 8
-maxalloc 16, 8
-maxalloc 17, 8
+maxalloc 1, 32
+maxalloc 2, 32
+maxalloc 3, 32
+maxalloc 4, 32
+maxalloc 5, 32
+maxalloc 6, 32
+maxalloc 7, 32
+maxalloc 8, 32
+maxalloc 9, 32
+maxalloc 10, 32
+maxalloc 11, 32
+maxalloc 12, 32
+maxalloc 13, 32
+maxalloc 14, 32
+maxalloc 15, 32
+maxalloc 16, 32
+maxalloc 17, 32
 
 connect "Blower", "outleft", "ReverbSC", "inleft"
 connect "Blower", "outright", "ReverbSC", "inright"
@@ -663,7 +663,7 @@ connect "FilteredSines", "outright", "ReverbSC", "inright"
 connect "FMWaterBell", "outleft", "ReverbSC", "inleft"
 connect "FMWaterBell", "outright", "ReverbSC", "inright"
 connect "Guitar", "outleft", "ReverbSC", "inleft"
-connect "Guitar", "outleft", "ReverbSC", "inleft"
+connect "Guitar", "outright", "ReverbSC", "inright"
 connect "Harpsichord", "outleft", "ReverbSC", "inleft"
 connect "Harpsichord", "outright", "ReverbSC", "inright"
 connect "Kung2", "outleft", "ReverbSC", "inleft"
@@ -685,7 +685,7 @@ connect "YiString", "outright", "ReverbSC", "inright"
 connect "Xing", "outleft", "ReverbSC", "inleft"
 connect "Xing", "outright", "ReverbSC", "inright"
 connect "ZakianFlute", "outleft", "ReverbSC", "inleft"
-connect "ZakianFlute", "outleft", "ReverbSC", "inleft"
+connect "ZakianFlute", "outright", "ReverbSC", "inright"
 connect "ReverbSC", "outleft", "MasterOutput", "inleft"
 connect "ReverbSC", "outright", "MasterOutput", "inright"
 
@@ -758,8 +758,8 @@ a_physical_envelope transeg 0,   i_attack, i_exponent,  1,   i_physical_decay, -
 ; The de-clicking envelope must have attack and release segments that damp 
 ; artifacts in the signal. The duration of these segments depends on 
 ; the behavior of the instrument, and may vary as a function of frequency.
-i_declick_attack = .004
-i_declick_release = i_declick_minimum * 2
+i_declick_attack = .008
+i_declick_release = .04
 ; The end of the note must be extended _past_ the end of the release segment.
 xtratim 1
 a_declicking_envelope cossegr 0, i_declick_attack, 1,  i_duration, 1,  i_declick_release, 0
@@ -863,8 +863,8 @@ a_signal chebyshevpoly asignal, 0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10
 ; The de-clicking envelope must have attack and release segments that damp 
 ; artifacts in the signal. The duration of these segments depends on 
 ; the behavior of the instrument, and may vary as a function of frequency.
-i_declick_attack = .005
-i_declick_release = .01
+i_declick_attack = .008
+i_declick_release = .04
 ; The end of the note must be extended _past_ the end of the release segment.
 xtratim 1
 a_declicking_envelope cossegr 0, i_declick_attack, 1,  i_duration, 1,  i_declick_release, 0
@@ -1142,9 +1142,9 @@ awt3 poscil amp3, 4.95 * i_frequency, gi_Xing_isine
 asig = awt1 + awt2 + awt3
 arel linenr 1,0, idur, .06
 a_signal = asig * arel * (iamp / inorm)
-i_attack = .002
+i_attack = .008
 i_sustain = p3
-i_release = 0.01
+i_release = 0.04
 xtratim i_attack + i_release
 a_declicking linsegr 0, i_attack, 1, i_sustain, 1, i_release, 0
 a_signal = a_signal * i_amplitude * a_declicking * k_gain
@@ -1208,12 +1208,12 @@ a_signal = (.6 * a_top_body + .8 * a_bottom_body + .6 * a_whole_body + .4 * a_si
 i_declick_minimum = .003
 i_attack = .001 / i_frequency + i_declick_minimum
 i_exponent = 7
-a_physical_envelope transeg 0,   i_attack, i_exponent,  1,   i_physical_decay, -i_exponent,  .2
+a_physical_envelope transeg 0,   i_attack, i_exponent,  1,   i_physical_decay, -i_exponent,  0
 ; The de-clicking envelope must have attack and release segments that damp 
 ; artifacts in the signal. The duration of these segments depends on 
 ; the behavior of the instrument, and may vary as a function of frequency.
 i_declick_attack = i_attack
-i_declick_release = i_declick_minimum * 2
+i_declick_release = .05
 ; The end of the note must be extended _past_ the end of the release segment.
 xtratim 1
 a_declicking_envelope cossegr 0, i_declick_attack, 1,  i_duration, 1,  i_declick_release, 0
@@ -1293,9 +1293,9 @@ a16 reverb2 a4, 4, 0.2
 a17 = (a15 + a4) * k7
 a18 = (a16 + a4) * k7
 a_signal = (a17 + a18)
-i_attack = .002
+i_attack = .008
 i_sustain = p3
-i_release = 0.01
+i_release = 0.04
 xtratim (i_attack + i_release)
 a_declicking linsegr 0, i_attack, 1, i_sustain, 1, i_release, 0
 a_signal = a_signal * i_amplitude * a_declicking * k_gain * 1.88
@@ -1378,8 +1378,8 @@ kamp = kenvelope
 aoutl grain ip4, ifqc, gk_Blower_grainDensity, gk_Blower_grainAmplitudeRange, gk_Blower_grainFrequencyRange, gk_Blower_grainDuration, igrtab, iwintab, 5
 aoutr grain ip4, ifqc, gk_Blower_grainDensity, gk_Blower_grainAmplitudeRange, gk_Blower_grainFrequencyRange, gk_Blower_grainDuration, igrtab, iwintab, 5
 a_signal = aoutl + aoutr
-i_attack = .002
-i_release = 0.01
+i_attack = .008
+i_release = 0.04
 xtratim i_attack + i_release
 a_declicking linsegr 0, i_attack, 1, i_sustain, 1, i_release, 0
 a_signal = a_signal * i_amplitude * a_declicking * k_gain
@@ -1468,7 +1468,7 @@ a_signal = (aleft + aright)
 i_declick_minimum = .003
 i_attack = .001 / i_frequency + i_declick_minimum
 i_declick_attack = i_attack
-i_declick_release = i_declick_minimum * 2
+i_declick_release = .04
 ; The end of the note must be extended _past_ the end of the release segment.
 xtratim 1
 a_declicking_envelope cossegr 0, i_declick_attack, 1,  i_duration, 1,  i_declick_release, 0
@@ -1540,7 +1540,7 @@ a_physical_envelope transeg 0,   i_attack, i_exponent,  1,   i_physical_decay, -
 ; artifacts in the signal. The duration of these segments depends on 
 ; the behavior of the instrument, and may vary as a function of frequency.
 i_declick_attack = i_attack
-i_declick_release = i_declick_minimum * 2
+i_declick_release = .04
 ; The end of the note must be extended _past_ the end of the release segment.
 xtratim 1
 a_declicking_envelope cossegr 0, i_declick_attack, 1,  i_duration, 1,  i_declick_release, 0
@@ -1745,8 +1745,8 @@ i_sustain = p3
 i_release = 0.01
 ; The end of the note must be extended _past_ the end of the release segment.
 xtratim 1
-i_declick_attack init .0008
-i_declick_release init .01
+i_declick_attack init .004
+i_declick_release init .04
 a_declicking_envelope cossegr 0, i_declick_attack, 1,  i_duration, 1,  i_declick_release, 0
 a_envelope = a_declicking_envelope
 a_filtered_envelope tonex a_envelope, 40, 4
@@ -1985,8 +1985,8 @@ a_signal balance afilt, asig
 i_attack = .002
 i_sustain = i_duration
 i_release = 0.01
-i_declick_attack = i_attack
-i_declick_release = i_declick_attack * 2
+i_declick_attack = .008
+i_declick_release = .04
 ; The end of the note must be extended _past_ the end of the release segment.
 xtratim 1
 a_declicking_envelope cossegr 0, i_declick_attack, 1,  i_duration, 1,  i_declick_release, 0
@@ -2079,7 +2079,7 @@ a_physical_envelope = aadsr ;  transeg 0,   i_attack, i_exponent,  1,   i_durati
 ; artifacts in the signal. The duration of these segments depends on 
 ; the behavior of the instrument, and may vary as a function of frequency.
 i_declick_attack = i_attack
-i_declick_release = i_declick_minimum * 2
+i_declick_release = .04
 ; The end of the note must be extended _past_ the end of the release segment.
 xtratim 5
 a_declicking_envelope cossegr 0, i_declick_attack, 1,  i_duration, 1,  i_declick_release, 0
@@ -2272,7 +2272,6 @@ instr MasterOutput
 aleft inleta "inleft"
 aright inleta "inright"
 k_gain = ampdb(gk_MasterOutput_level)
-printks2 "Master gain: %f\n", k_gain
 iamp init 1
 aleft butterlp aleft, 18000
 aright butterlp aright, 18000
