@@ -20,6 +20,12 @@ that that derivative software must comply with the LGPL.
 
 ## [Michael Gogins](https://michaelgogins.tumblr.com)
 
+**_NOTE_**: This repository is now deprecated, has been archived, and is superseded 
+by my [cloud-7](https://github.com/gogins/cloud-7) project, which unifies all 
+capabilities of cloud-5, together with artificial intelligence, in the form of a 
+Web application rather than a toolkit. All compositions take the form of a 
+single .csd file.
+
 The cloud-5 system is a toolkit and library designed for creating computer 
 music that is hosted on Web servers and that runs and plays in the user's Web 
 browser. In theory, that can be any current Web browser, even on smartphones 
